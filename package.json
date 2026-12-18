@@ -1,0 +1,10 @@
+{
+  "name": "ara2081",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Orbital Habitats Planner \u2014 rotating habitats, gravity and life support planner",
+  "engines": {
+    "node": ">=22"
+  }
+}
