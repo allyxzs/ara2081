@@ -1,0 +1,20 @@
+{
+ "habitats": [
+  {
+   "name": "Example ring",
+   "radius_m": 300,
+   "rpm": 1.7,
+   "crew": 250,
+   "days": 1095,
+   "recycling": 0.94
+  },
+  {
+   "name": "Example wheel",
+   "radius_m": 1200,
+   "rpm": 0.85,
+   "crew": 8000,
+   "days": 7300,
+   "recycling": 0.98
+  }
+ ]
+}
